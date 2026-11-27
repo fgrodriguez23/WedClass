@@ -1,0 +1,65 @@
+# def check_inventory(inventory):
+#     low_stock = []
+
+#     for item in inventory.keys():
+#         if inventory[item] < 5:
+#             low_stock.append(item)
+
+#     return low_stock
+
+
+# inventory = {
+#     "apple": 0,
+#     "milk": 0,
+#     "bread": 0
+# }
+
+# for item in inventory.keys():
+#     inventory[item] = int(input("Enter the quantity of " + item + ": "))
+
+# low_stock = check_inventory(inventory)
+
+# if len(low_stock) == 0:
+#     print("All items are in stock.")
+# else:
+#     print("Items that need to be restocked:")
+#     for item in low_stock:
+#         print(item)
+
+def calculate_average(grades):
+    total = 0
+
+    for grade in grades:
+        total = total + grade
+
+    return total / len(grades)
+
+
+grade1 = int(input("Enter the first grade: "))
+grade2 = int(input("Enter the second grade: "))
+grade3 = int(input("Enter the third grade: "))
+
+grades = [grade1, grade2, grade3]
+
+average = calculate_average(grades)
+
+grade_scale = {
+    "A": 90,
+    "B": 80,
+    "C": 70,
+    "D": 60
+}
+
+if average >= grade_scale["A"]:
+    letter = "A"
+elif average >= grade_scale["B"]:
+    letter = "B"
+elif average >= grade_scale["C"]:
+    letter = "C"
+elif average >= grade_scale["D"]:
+    letter = "D"
+else:
+    letter = "F"
+
+print("Average:", average)
+print("Letter grade:", letter)
