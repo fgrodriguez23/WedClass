@@ -21,5 +21,6 @@ if market_cap > 0 and liquidity >= 0:
     else:
         print("No low liquidity warning from this check.")
 else:
-    print("Please enter valid numbers.")
+    print("Please enter valid numbers.")    
+    
 
