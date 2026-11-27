@@ -15,7 +15,7 @@ if market_cap > 0 and liquidity >= 0:
     liquidity_percent = (liquidity / market_cap) * 100
     print("Liquidity percentage:", liquidity_percent, "%")
 
-    # Example rule that I can change later
+    
     if liquidity < 10000:
         print("Warning: This coin has low liquidity.")
     else:
